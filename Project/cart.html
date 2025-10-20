@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>My Cart | Step Ordering</title>
+  <link rel="stylesheet" href="style.css"/>
+  <script src="https://kit.fontawesome.com/a2e0e9d6c2.js" crossorigin="anonymous"></script>
+</head>
+<body>
+  
+  <header class="main-header">
+    <div class="header-container">
+      <div class="logo">
+        <h1><span>Step</span> <em>Ordering</em></h1>
+      </div>
+
+      <nav class="navbar">
+        <a href="index.html" class="nav-link home-link">
+          Home
+          <img src="https://cdn-icons-png.flaticon.com/512/1404/1404945.png" alt="pizza" class="pizza-icon"/>
+        </a>
+
+        <a href="cart.html" class="nav-link cart-link">
+          Cart <span class="cart-count">0</span>
+          <i class="fa-solid fa-motorcycle"></i>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+ 
+  <section class="hero hero-cart">
+    <h2>My Cart</h2>
+  </section>
+
+ 
+  <section class="cart-section">
+    <div class="cart-breadcrumb">Home / <span>Cart</span></div>
+
+    <h2 class="cart-title">Cart</h2>
+
+    <div class="cart-table-wrap">
+      <table class="cart-table">
+        <thead>
+          <tr>
+            <th class="left">Product</th>
+            <th>Qty</th>
+            <th>Price</th>
+            <th>Total</th>
+            <th class="right">Action</th>
+          </tr>
+        </thead>
+        <tbody id="cart-body">
+        </tbody>
+      </table>
+
+      <div class="cart-footer-row">
+        <div class="cart-total">
+          <span>Total :</span>
+          <strong id="cart-total">$0.00</strong>
+        </div>
+        <button class="checkout-btn">PROCEED TO CHECKOUT</button>
+      </div>
+    </div>
+  </section>
+
+  <script src="app.js"></script>
+</body>
+</html>

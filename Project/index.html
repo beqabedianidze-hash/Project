@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Step Ordering</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <script src="https://kit.fontawesome.com/a2e0e9d6c2.js" crossorigin="anonymous"></script>
+</head>
+<body>
+  
+  <header class="main-header">
+    <div class="header-container">
+      <div class="logo">
+        <h1><span>Step</span> <em>Ordering</em></h1>
+      </div>
+
+      <nav class="navbar">
+        <a href="index.html" class="nav-link home-link">
+          Home
+          <img src="https://cdn-icons-png.flaticon.com/512/1404/1404945.png" alt="pizza" class="pizza-icon" />
+        </a>
+
+        <a href="cart.html" class="nav-link cart-link">
+          Cart <span class="cart-count">0</span>
+          <i class="fa-solid fa-motorcycle"></i>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+ 
+  <section class="hero">
+    <h2>Fast And Efficient, Online Ordering You Must Try.</h2>
+  </section>
+
+ 
+  <section class="categories-section">
+    <h2>Categories</h2>
+
+    <div class="category-tabs" id="categoryTabs">
+      
+      <button class="active" data-id="all">All</button>
+      <button data-id="1">Salads</button>
+      <button data-id="2">Soups</button>
+      <button data-id="3">Chicken-Dishes</button>
+      <button data-id="4">Beef-Dishes</button>
+      <button data-id="5">Seafood-Dishes</button>
+      <button data-id="6">Vegetable-Dishes</button>
+      <button data-id="7">Bits&Bites</button>
+      <button data-id="8">On-The-Side</button>
+    </div>
+
+    <div class="content-wrapper">
+  
+      <aside class="filter-panel">
+        <div class="filter-header">
+          <h3>Filter</h3>
+          <i class="fa-solid fa-filter"></i>
+        </div>
+
+        <label for="spice-range" class="filter-label">
+          Spiciness: <span id="spice-label">Not Chosen</span>
+        </label>
+        <input type="range" id="spice-range" min="0" max="4" step="1" value="0"/>
+
+        <div class="checkbox-group">
+          <label><input type="checkbox" id="no-nuts"> No Nuts</label>
+          <label><input type="checkbox" id="vegetarian"> Vegetarian Only</label>
+        </div>
+
+        <button id="reset-btn" class="reset">RESET</button>
+        <button id="apply-btn" class="apply">APPLY FILTER</button>
+      </aside>
+
+     
+      <section class="cards-area" id="product-container"></section>
+    </div>
+  </section>
+
+  <script src="app.js"></script>
+</body>
+</html>
